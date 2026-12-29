@@ -1,0 +1,16 @@
+Customer_ID,Name,Gender,Join_Date,Age,Monthly_Spend
+ 001 , Alice ,F,01/05/2024,25,4500
+002,BOB,male,2024-05-03,thirty,5200
+003,charlie,M,05-04-2024,29,6100
+004,Dina,Female,2024/05/05,,4800
+005,Esha,F,2024-05-06,41,999999
+006,Farhan,M,2024-05-07,35,5600
+006,Farhan,M,2024-05-07,35,5600
+007,Gita,female,not-a-date,27,5100
+008,Hari,Male,2024-05-09,-4,4300
+009,Isha,Other,2024-05-10,32,
+010,Jay,M,2024-05-11,38,5900
+011,Kiran,F,2024-05-12,45,6500
+012,Liam,male,2024-05-13,22,4700
+013,Mina,Female,2024-05-14,31,5300
+014,Noah,M,2024-05-15,28,4950
