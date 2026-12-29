@@ -1,0 +1,421 @@
+Customer_ID,Date,Age,Gender,Product,Category,Quantity,Unit_Price,Total_Amount
+C013,2024-02-18,39,Male,Diary,Stationery,3,180,540
+C147,2025-01-16,43,Male,Water Bottle,Home,1,250,250
+C076,2025-01-27,24,Female,Diary,Stationery,3,180,540
+C097,2024-07-21,55,Male,Water Bottle,Home,4,250,1000
+C134,2024-10-25,28,Male,Desk Lamp,Home,2,899,1798
+C095,2024-02-04,31,Male,Keyboard,Electronics,4,999,3996
+C102,2025-01-18,64,Male,Pen Set,Stationery,1,120,120
+C071,2025-03-01,35,Female,Diary,Stationery,1,180,180
+C055,2024-10-25,50,Male,Notebook,Stationery,3,80,240
+C056,2025-06-13,61,Female,Pen Set,Stationery,2,120,240
+C050,2025-03-11,24,Male,Water Bottle,Home,2,250,500
+C066,2024-05-04,63,Male,USB Cable,Electronics,3,199,597
+C066,2024-12-10,32,Male,Lunch Box,Home,1,399,399
+C044,2025-03-16,61,Male,Keyboard,Electronics,2,999,1998
+C120,2024-12-14,27,Female,Notebook,Stationery,4,80,320
+C106,2025-03-06,40,Male,Diary,Stationery,3,180,540
+C037,2024-10-30,45,Female,Desk Lamp,Home,3,899,2697
+C071,2024-03-03,49,Male,Desk Lamp,Home,3,899,2697
+C014,2024-02-13,48,Male,Diary,Stationery,3,180,540
+C005,2024-11-01,46,Female,Diary,Stationery,2,180,360
+C006,2025-06-21,37,Male,Water Bottle,Home,2,250,500
+C043,2024-05-07,59,Female,Diary,Stationery,1,180,180
+C150,2024-08-25,44,Male,Backpack,Accessories,1,1299,1299
+C123,2024-12-29,38,Female,Pen Set,Stationery,2,120,240
+C105,2024-07-01,22,Male,Wireless Mouse,Electronics,1,599,599
+C076,2024-09-09,61,Female,Lunch Box,Home,1,399,399
+C036,2024-09-29,39,Female,Lunch Box,Home,2,399,798
+C055,2024-06-13,47,Female,Lunch Box,Home,3,399,1197
+C075,2024-07-06,64,Male,Notebook,Stationery,2,80,160
+C146,2025-01-17,54,Male,Desk Lamp,Home,2,899,1798
+C012,2024-05-22,39,Female,Lunch Box,Home,4,399,1596
+C069,2024-02-22,24,Female,Desk Lamp,Home,4,899,3596
+C070,2025-01-29,45,Female,Headphones,Electronics,4,1499,5996
+C108,2025-04-13,41,Female,Wireless Mouse,Electronics,4,599,2396
+C095,2024-06-17,46,Male,Backpack,Accessories,1,1299,1299
+C007,2024-02-16,55,Male,Diary,Stationery,2,180,360
+C027,2024-04-12,24,Female,Headphones,Electronics,3,1499,4497
+C139,2024-11-17,32,Male,Diary,Stationery,1,180,180
+C023,2024-09-01,46,Female,Pen Set,Stationery,3,120,360
+C118,2025-06-08,40,Female,Desk Lamp,Home,2,899,1798
+C025,2024-05-30,41,Male,Desk Lamp,Home,3,899,2697
+C041,2024-11-08,56,Female,USB Cable,Electronics,2,199,398
+C055,2024-10-25,39,Female,USB Cable,Electronics,4,199,796
+C022,2025-03-27,44,Male,Wireless Mouse,Electronics,4,599,2396
+C037,2024-06-21,50,Female,Notebook,Stationery,3,80,240
+C116,2024-12-26,63,Female,Lunch Box,Home,3,399,1197
+C022,2024-12-02,29,Female,Keyboard,Electronics,4,999,3996
+C125,2024-10-30,32,Male,USB Cable,Electronics,2,199,398
+C094,2025-06-10,63,Female,Headphones,Electronics,1,1499,1499
+C141,2024-10-08,65,Female,Keyboard,Electronics,2,999,1998
+C023,2024-10-18,38,Other,Wireless Mouse,Electronics,2,599,1198
+C134,2025-05-02,58,Male,Notebook,Stationery,3,80,240
+C051,2024-03-04,33,Male,USB Cable,Electronics,2,199,398
+C015,2024-12-27,60,Male,Pen Set,Stationery,2,120,240
+C005,2024-07-26,62,Female,Headphones,Electronics,1,1499,1499
+C023,2024-03-08,60,Female,Wireless Mouse,Electronics,4,599,2396
+C043,2024-07-19,59,Female,Backpack,Accessories,3,1299,3897
+C146,2024-06-18,33,Male,Wallet,Accessories,4,699,2796
+C042,2024-08-25,18,Female,Notebook,Stationery,4,80,320
+C019,2024-03-13,64,Male,Wireless Mouse,Electronics,3,599,1797
+C130,2025-05-22,45,Female,Lunch Box,Home,4,399,1596
+C111,2025-03-15,22,Female,Wireless Mouse,Electronics,3,599,1797
+C146,2024-08-25,62,Female,Notebook,Stationery,3,80,240
+C100,2024-06-13,42,Male,Notebook,Stationery,2,80,160
+C090,2024-10-11,62,Female,Headphones,Electronics,4,1499,5996
+C016,2024-10-30,58,Female,Notebook,Stationery,3,80,240
+C028,2025-02-13,64,Male,Desk Lamp,Home,1,899,899
+C071,2025-05-25,38,Male,Lunch Box,Home,4,399,1596
+C038,2025-04-08,23,Male,Wireless Mouse,Electronics,3,599,1797
+C080,2025-03-11,34,Male,Desk Lamp,Home,1,899,899
+C018,2025-05-25,46,Female,Keyboard,Electronics,4,999,3996
+C098,2024-07-23,23,Male,Wallet,Accessories,2,699,1398
+C150,2024-05-29,29,Female,Desk Lamp,Home,3,899,2697
+C016,2025-02-12,64,Female,Keyboard,Electronics,4,999,3996
+C048,2024-09-17,25,Male,Backpack,Accessories,2,1299,2598
+C139,2024-06-18,61,Female,Wallet,Accessories,1,699,699
+C082,2024-03-26,25,Female,Headphones,Electronics,3,1499,4497
+C027,2024-01-12,27,Female,Lunch Box,Home,1,399,399
+C125,2024-08-22,50,Female,Backpack,Accessories,3,1299,3897
+C132,2024-06-22,53,Male,Wallet,Accessories,3,699,2097
+C035,2024-10-20,26,Female,Wireless Mouse,Electronics,2,599,1198
+C063,2024-05-16,63,Female,Backpack,Accessories,3,1299,3897
+C014,2024-01-04,43,Female,Pen Set,Stationery,4,120,480
+C139,2025-03-31,37,Female,Notebook,Stationery,1,80,80
+C049,2025-04-02,61,Other,Keyboard,Electronics,4,999,3996
+C097,2025-03-14,48,Male,USB Cable,Electronics,4,199,796
+C146,2025-02-08,43,Male,Notebook,Stationery,4,80,320
+C058,2025-04-14,55,Male,Keyboard,Electronics,2,999,1998
+C025,2024-05-16,24,Male,Headphones,Electronics,1,1499,1499
+C056,2024-08-16,34,Female,Backpack,Accessories,1,1299,1299
+C036,2025-02-07,36,Male,Headphones,Electronics,2,1499,2998
+C138,2024-06-11,50,Male,Diary,Stationery,4,180,720
+C074,2025-02-25,43,Male,Headphones,Electronics,2,1499,2998
+C080,2024-12-22,44,Male,Water Bottle,Home,4,250,1000
+C090,2024-02-09,53,Female,Headphones,Electronics,1,1499,1499
+C020,2025-01-15,62,Male,USB Cable,Electronics,4,199,796
+C079,2024-12-14,52,Female,Notebook,Stationery,3,80,240
+C144,2025-05-26,64,Male,Lunch Box,Home,1,399,399
+C140,2024-08-10,55,Male,Backpack,Accessories,2,1299,2598
+C089,2025-06-01,52,Female,Notebook,Stationery,2,80,160
+C002,2024-10-11,26,Male,Backpack,Accessories,1,1299,1299
+C079,2024-11-09,50,Male,Desk Lamp,Home,2,899,1798
+C021,2025-05-18,41,Male,Diary,Stationery,3,180,540
+C018,2025-05-24,55,Female,Keyboard,Electronics,1,999,999
+C032,2024-09-24,38,Male,Backpack,Accessories,3,1299,3897
+C135,2025-01-02,53,Male,Lunch Box,Home,2,399,798
+C047,2024-12-13,35,Female,Headphones,Electronics,4,1499,5996
+C141,2024-03-27,22,Female,Wallet,Accessories,1,699,699
+C143,2025-02-07,53,Male,Pen Set,Stationery,1,120,120
+C072,2025-05-27,47,Female,Pen Set,Stationery,4,120,480
+C064,2024-12-22,52,Male,Wallet,Accessories,1,699,699
+C096,2024-03-05,60,Female,Headphones,Electronics,4,1499,5996
+C015,2024-09-18,50,Female,Backpack,Accessories,1,1299,1299
+C045,2024-09-05,38,Female,Lunch Box,Home,4,399,1596
+C111,2024-06-21,32,Male,Desk Lamp,Home,1,899,899
+C150,2025-03-03,36,Male,USB Cable,Electronics,1,199,199
+C100,2025-01-09,58,Female,Headphones,Electronics,4,1499,5996
+C098,2025-06-30,24,Female,Wireless Mouse,Electronics,3,599,1797
+C068,2025-01-07,19,Female,Keyboard,Electronics,4,999,3996
+C030,2024-03-19,56,Male,Keyboard,Electronics,4,999,3996
+C024,2024-06-07,19,Female,Backpack,Accessories,4,1299,5196
+C121,2024-01-29,65,Female,Diary,Stationery,3,180,540
+C146,2024-06-06,20,Male,Keyboard,Electronics,1,999,999
+C105,2025-05-22,58,Male,Notebook,Stationery,4,80,320
+C105,2024-09-01,27,Female,Wireless Mouse,Electronics,2,599,1198
+C095,2024-10-02,44,Male,USB Cable,Electronics,3,199,597
+C003,2024-09-02,53,Female,Notebook,Stationery,4,80,320
+C148,2024-05-28,43,Male,Notebook,Stationery,3,80,240
+C033,2024-10-05,47,Female,Wireless Mouse,Electronics,1,599,599
+C026,2025-04-28,37,Female,Desk Lamp,Home,3,899,2697
+C082,2025-02-25,65,Female,Water Bottle,Home,2,250,500
+C086,2025-03-04,59,Female,Headphones,Electronics,3,1499,4497
+C081,2024-05-15,32,Male,Wallet,Accessories,3,699,2097
+C142,2025-01-17,39,Female,Headphones,Electronics,3,1499,4497
+C020,2024-09-09,37,Male,USB Cable,Electronics,3,199,597
+C042,2024-03-06,63,Female,Wallet,Accessories,1,699,699
+C146,2024-12-02,47,Male,Desk Lamp,Home,4,899,3596
+C033,2024-08-13,58,Male,Notebook,Stationery,2,80,160
+C072,2024-11-25,19,Female,Headphones,Electronics,4,1499,5996
+C086,2024-09-16,22,Male,Notebook,Stationery,1,80,80
+C093,2024-11-18,49,Male,Lunch Box,Home,3,399,1197
+C083,2024-06-21,34,Female,Water Bottle,Home,4,250,1000
+C122,2024-10-16,35,Male,Backpack,Accessories,3,1299,3897
+C139,2025-02-06,24,Male,USB Cable,Electronics,4,199,796
+C078,2025-02-05,56,Female,USB Cable,Electronics,2,199,398
+C018,2025-04-03,19,Female,Pen Set,Stationery,2,120,240
+C085,2025-04-20,20,Female,Keyboard,Electronics,4,999,3996
+C048,2024-07-01,53,Male,Desk Lamp,Home,1,899,899
+C063,2025-05-08,57,Male,Wireless Mouse,Electronics,2,599,1198
+C091,2024-07-22,29,Female,Lunch Box,Home,1,399,399
+C068,2024-10-05,64,Other,Pen Set,Stationery,3,120,360
+C104,2025-02-26,54,Male,Desk Lamp,Home,2,899,1798
+C102,2025-02-15,48,Female,Pen Set,Stationery,4,120,480
+C025,2024-04-24,40,Female,Diary,Stationery,3,180,540
+C031,2024-08-16,65,Male,Keyboard,Electronics,4,999,3996
+C022,2025-04-03,49,Female,Diary,Stationery,4,180,720
+C007,2025-04-06,21,Male,Pen Set,Stationery,2,120,240
+C023,2024-08-25,62,Female,Desk Lamp,Home,2,899,1798
+C029,2024-05-13,20,Female,Keyboard,Electronics,4,999,3996
+C088,2024-06-08,65,Male,Water Bottle,Home,2,250,500
+C129,2024-01-08,29,Male,Notebook,Stationery,2,80,160
+C101,2024-12-14,37,Male,USB Cable,Electronics,3,199,597
+C133,2024-12-01,35,Male,Wireless Mouse,Electronics,3,599,1797
+C073,2024-07-04,33,Male,Wallet,Accessories,4,699,2796
+C046,2025-01-11,42,Male,Keyboard,Electronics,2,999,1998
+C052,2024-11-17,36,Male,Notebook,Stationery,4,80,320
+C150,2025-04-08,23,Female,USB Cable,Electronics,3,199,597
+C027,2025-05-16,36,Female,Backpack,Accessories,3,1299,3897
+C104,2024-06-22,19,Male,Water Bottle,Home,2,250,500
+C090,2024-09-02,24,Female,Desk Lamp,Home,2,899,1798
+C108,2024-08-15,51,Male,Headphones,Electronics,1,1499,1499
+C072,2025-06-21,60,Male,Diary,Stationery,3,180,540
+C094,2024-12-22,52,Other,Keyboard,Electronics,3,999,2997
+C018,2025-03-03,21,Male,Desk Lamp,Home,4,899,3596
+C063,2025-03-18,44,Male,Desk Lamp,Home,3,899,2697
+C044,2025-06-14,25,Male,Notebook,Stationery,4,80,320
+C045,2025-06-14,34,Female,Lunch Box,Home,3,399,1197
+C074,2024-01-23,64,Other,USB Cable,Electronics,4,199,796
+C012,2025-04-15,64,Female,Desk Lamp,Home,2,899,1798
+C084,2025-03-10,28,Male,Backpack,Accessories,1,1299,1299
+C009,2024-05-25,57,Female,Wallet,Accessories,2,699,1398
+C017,2024-07-22,35,Male,Wallet,Accessories,1,699,699
+C111,2025-02-21,55,Male,Lunch Box,Home,3,399,1197
+C008,2025-02-08,36,Female,Pen Set,Stationery,4,120,480
+C143,2024-02-25,59,Female,Backpack,Accessories,1,1299,1299
+C005,2024-10-08,43,Female,Headphones,Electronics,3,1499,4497
+C063,2025-01-17,50,Female,Keyboard,Electronics,3,999,2997
+C129,2025-04-11,55,Female,USB Cable,Electronics,2,199,398
+C083,2025-01-23,37,Female,Backpack,Accessories,2,1299,2598
+C013,2025-04-29,50,Female,Keyboard,Electronics,1,999,999
+C096,2024-09-03,56,Other,Lunch Box,Home,2,399,798
+C021,2024-06-11,43,Male,Diary,Stationery,2,180,360
+C010,2024-04-12,51,Male,Wallet,Accessories,4,699,2796
+C075,2024-08-02,28,Female,Desk Lamp,Home,4,899,3596
+C084,2024-02-26,21,Female,Pen Set,Stationery,1,120,120
+C096,2024-01-10,64,Female,Headphones,Electronics,2,1499,2998
+C076,2024-09-02,64,Male,Desk Lamp,Home,4,899,3596
+C135,2024-10-22,34,Female,Wallet,Accessories,2,699,1398
+C148,2024-11-02,61,Male,Headphones,Electronics,4,1499,5996
+C099,2025-02-10,47,Female,Water Bottle,Home,3,250,750
+C053,2025-04-12,33,Female,Water Bottle,Home,2,250,500
+C085,2025-04-23,20,Male,Wireless Mouse,Electronics,2,599,1198
+C143,2024-11-16,39,Male,Diary,Stationery,3,180,540
+C123,2025-06-28,30,Male,Backpack,Accessories,3,1299,3897
+C048,2024-05-26,26,Male,Diary,Stationery,2,180,360
+C144,2024-02-25,33,Male,Desk Lamp,Home,3,899,2697
+C111,2025-05-26,19,Male,Desk Lamp,Home,1,899,899
+C037,2024-02-26,20,Female,Headphones,Electronics,1,1499,1499
+C008,2025-06-22,42,Female,Desk Lamp,Home,2,899,1798
+C058,2024-01-28,48,Female,Keyboard,Electronics,1,999,999
+C074,2025-05-06,27,Female,Lunch Box,Home,2,399,798
+C001,2024-08-03,25,Female,Water Bottle,Home,2,250,500
+C042,2024-08-14,18,Male,Keyboard,Electronics,1,999,999
+C065,2024-09-24,37,Male,Wireless Mouse,Electronics,2,599,1198
+C090,2024-09-12,30,Female,Keyboard,Electronics,3,999,2997
+C103,2024-05-12,59,Female,Keyboard,Electronics,2,999,1998
+C075,2025-02-10,62,Female,Headphones,Electronics,1,1499,1499
+C023,2024-09-09,27,Female,Keyboard,Electronics,3,999,2997
+C140,2024-06-23,62,Female,Notebook,Stationery,1,80,80
+C017,2024-04-13,25,Male,Diary,Stationery,1,180,180
+C104,2024-09-17,45,Male,Water Bottle,Home,1,250,250
+C129,2025-04-09,31,Male,Desk Lamp,Home,1,899,899
+C044,2024-09-07,55,Male,Notebook,Stationery,4,80,320
+C069,2024-05-19,44,Male,Water Bottle,Home,4,250,1000
+C023,2025-05-12,35,Male,Wallet,Accessories,1,699,699
+C091,2024-06-23,23,Female,USB Cable,Electronics,4,199,796
+C130,2024-10-08,33,Female,Pen Set,Stationery,3,120,360
+C003,2024-01-17,36,Female,Lunch Box,Home,2,399,798
+C124,2024-12-26,51,Male,Lunch Box,Home,4,399,1596
+C090,2024-06-22,25,Female,Notebook,Stationery,4,80,320
+C120,2025-02-28,51,Female,Notebook,Stationery,3,80,240
+C001,2024-10-04,30,Female,Notebook,Stationery,4,80,320
+C086,2024-10-29,46,Female,Wallet,Accessories,3,699,2097
+C081,2025-05-05,37,Male,Notebook,Stationery,4,80,320
+C020,2024-04-09,20,Male,Headphones,Electronics,3,1499,4497
+C126,2024-06-10,64,Female,Pen Set,Stationery,3,120,360
+C126,2024-01-29,29,Male,Backpack,Accessories,1,1299,1299
+C084,2024-05-18,26,Female,Backpack,Accessories,3,1299,3897
+C041,2025-02-15,52,Male,Lunch Box,Home,3,399,1197
+C063,2025-02-18,25,Male,Lunch Box,Home,4,399,1596
+C065,2025-05-30,56,Male,Wireless Mouse,Electronics,1,599,599
+C134,2024-08-11,55,Female,Wallet,Accessories,1,699,699
+C040,2024-03-28,25,Other,Lunch Box,Home,2,399,798
+C129,2024-04-07,62,Male,Lunch Box,Home,1,399,399
+C097,2024-05-13,40,Male,Water Bottle,Home,2,250,500
+C078,2025-04-25,37,Male,Backpack,Accessories,2,1299,2598
+C067,2024-12-23,55,Male,Lunch Box,Home,3,399,1197
+C130,2024-02-27,51,Male,Diary,Stationery,4,180,720
+C069,2024-10-02,27,Male,Notebook,Stationery,1,80,80
+C057,2024-01-13,65,Male,Water Bottle,Home,4,250,1000
+C053,2025-05-24,36,Female,Keyboard,Electronics,3,999,2997
+C062,2024-11-28,36,Male,USB Cable,Electronics,3,199,597
+C051,2024-11-10,40,Female,Wallet,Accessories,3,699,2097
+C020,2024-07-25,54,Female,Pen Set,Stationery,2,120,240
+C110,2024-06-17,34,Male,Lunch Box,Home,1,399,399
+C114,2024-05-13,40,Male,Water Bottle,Home,1,250,250
+C072,2024-07-07,27,Female,Headphones,Electronics,2,1499,2998
+C039,2024-10-12,39,Female,Wireless Mouse,Electronics,2,599,1198
+C102,2024-01-05,64,Male,Desk Lamp,Home,1,899,899
+C038,2024-09-28,29,Female,Keyboard,Electronics,1,999,999
+C016,2024-06-20,60,Male,Diary,Stationery,2,180,360
+C143,2025-06-22,35,Female,Backpack,Accessories,4,1299,5196
+C064,2024-08-12,32,Male,Notebook,Stationery,4,80,320
+C093,2024-02-23,53,Male,Diary,Stationery,4,180,720
+C017,2024-10-11,30,Female,Notebook,Stationery,1,80,80
+C111,2025-04-11,43,Female,Pen Set,Stationery,3,120,360
+C005,2025-04-08,37,Male,Pen Set,Stationery,4,120,480
+C142,2025-02-26,46,Female,Wireless Mouse,Electronics,1,599,599
+C027,2024-05-07,22,Female,Keyboard,Electronics,3,999,2997
+C063,2025-04-08,49,Female,Backpack,Accessories,1,1299,1299
+C087,2024-04-11,52,Male,Water Bottle,Home,4,250,1000
+C080,2025-04-23,43,Female,Lunch Box,Home,2,399,798
+C012,2024-07-01,25,Male,Water Bottle,Home,2,250,500
+C078,2025-04-30,33,Male,Wireless Mouse,Electronics,4,599,2396
+C055,2024-09-04,43,Female,USB Cable,Electronics,2,199,398
+C143,2024-03-13,26,Male,Pen Set,Stationery,1,120,120
+C144,2025-04-01,25,Male,Wallet,Accessories,1,699,699
+C005,2024-04-23,59,Female,Notebook,Stationery,2,80,160
+C011,2024-03-26,33,Male,Wallet,Accessories,1,699,699
+C080,2024-09-11,43,Female,Wallet,Accessories,2,699,1398
+C056,2025-04-04,57,Male,Wallet,Accessories,1,699,699
+C139,2024-09-13,57,Female,Keyboard,Electronics,1,999,999
+C099,2024-11-01,34,Male,Wireless Mouse,Electronics,4,599,2396
+C120,2024-12-06,48,Female,Wireless Mouse,Electronics,4,599,2396
+C114,2024-04-25,39,Male,Wallet,Accessories,3,699,2097
+C043,2024-01-02,31,Female,USB Cable,Electronics,4,199,796
+C119,2024-08-05,24,Female,Desk Lamp,Home,4,899,3596
+C139,2024-12-11,25,Female,Desk Lamp,Home,2,899,1798
+C099,2024-08-14,40,Male,Lunch Box,Home,3,399,1197
+C143,2024-11-24,47,Female,Wireless Mouse,Electronics,2,599,1198
+C088,2024-10-31,50,Male,Water Bottle,Home,1,250,250
+C134,2024-01-23,31,Male,Wallet,Accessories,2,699,1398
+C026,2024-05-31,43,Male,Wallet,Accessories,2,699,1398
+C055,2024-06-14,52,Male,Pen Set,Stationery,4,120,480
+C089,2024-08-03,44,Male,Pen Set,Stationery,4,120,480
+C063,2024-10-05,33,Male,Lunch Box,Home,4,399,1596
+C039,2024-08-08,37,Female,Pen Set,Stationery,3,120,360
+C101,2024-03-09,33,Male,Diary,Stationery,1,180,180
+C121,2025-02-04,18,Female,Backpack,Accessories,2,1299,2598
+C130,2024-04-18,63,Female,Notebook,Stationery,4,80,320
+C115,2025-05-14,24,Female,Lunch Box,Home,1,399,399
+C102,2024-03-16,31,Male,Headphones,Electronics,2,1499,2998
+C116,2025-02-09,44,Male,Water Bottle,Home,4,250,1000
+C039,2025-06-05,53,Male,USB Cable,Electronics,3,199,597
+C067,2024-02-05,64,Female,Headphones,Electronics,3,1499,4497
+C061,2025-01-09,43,Male,USB Cable,Electronics,1,199,199
+C128,2025-06-10,39,Male,Backpack,Accessories,2,1299,2598
+C082,2025-04-12,59,Male,Headphones,Electronics,2,1499,2998
+C061,2024-08-30,34,Female,Backpack,Accessories,4,1299,5196
+C127,2025-05-14,33,Other,Wallet,Accessories,4,699,2796
+C016,2024-01-12,54,Male,Lunch Box,Home,4,399,1596
+C037,2024-09-19,51,Male,Backpack,Accessories,2,1299,2598
+C055,2024-12-12,30,Male,Headphones,Electronics,2,1499,2998
+C123,2024-08-12,49,Male,Headphones,Electronics,1,1499,1499
+C069,2024-11-08,18,Female,Water Bottle,Home,2,250,500
+C021,2025-03-12,29,Male,Notebook,Stationery,4,80,320
+C043,2024-11-26,36,Other,Notebook,Stationery,1,80,80
+C064,2024-04-15,19,Male,Wallet,Accessories,1,699,699
+C141,2025-04-25,65,Female,Wallet,Accessories,2,699,1398
+C041,2024-03-16,29,Male,Backpack,Accessories,4,1299,5196
+C087,2024-05-02,23,Male,Backpack,Accessories,2,1299,2598
+C083,2024-04-06,42,Male,Notebook,Stationery,2,80,160
+C004,2024-06-10,49,Other,Lunch Box,Home,4,399,1596
+C015,2025-06-30,23,Male,Wireless Mouse,Electronics,3,599,1797
+C027,2024-03-05,33,Female,Wallet,Accessories,2,699,1398
+C101,2024-08-20,35,Female,Water Bottle,Home,1,250,250
+C141,2024-06-26,57,Male,Diary,Stationery,3,180,540
+C113,2024-08-15,29,Male,Pen Set,Stationery,2,120,240
+C086,2024-04-01,60,Female,Desk Lamp,Home,1,899,899
+C024,2025-04-25,33,Male,Keyboard,Electronics,1,999,999
+C014,2024-06-02,20,Female,Wireless Mouse,Electronics,3,599,1797
+C006,2024-08-26,22,Male,Keyboard,Electronics,4,999,3996
+C010,2025-02-12,26,Female,Diary,Stationery,2,180,360
+C081,2025-04-15,44,Male,Headphones,Electronics,4,1499,5996
+C089,2024-01-24,36,Male,Notebook,Stationery,2,80,160
+C076,2024-05-20,27,Male,Headphones,Electronics,4,1499,5996
+C094,2025-01-25,35,Female,Desk Lamp,Home,2,899,1798
+C018,2024-04-23,64,Female,Backpack,Accessories,4,1299,5196
+C010,2024-07-03,26,Male,Water Bottle,Home,1,250,250
+C021,2024-08-05,58,Male,Lunch Box,Home,4,399,1596
+C143,2024-04-08,36,Male,Desk Lamp,Home,4,899,3596
+C029,2025-06-17,39,Female,Wallet,Accessories,4,699,2796
+C001,2024-09-15,31,Male,Backpack,Accessories,4,1299,5196
+C125,2024-11-05,36,Male,Lunch Box,Home,3,399,1197
+C056,2024-09-10,20,Male,Wireless Mouse,Electronics,3,599,1797
+C063,2024-09-22,31,Male,Backpack,Accessories,2,1299,2598
+C114,2024-02-26,44,Female,Diary,Stationery,2,180,360
+C048,2024-05-28,25,Male,Notebook,Stationery,3,80,240
+C002,2024-12-15,21,Female,Lunch Box,Home,4,399,1596
+C097,2024-04-26,55,Female,Backpack,Accessories,4,1299,5196
+C127,2025-04-04,40,Male,Keyboard,Electronics,1,999,999
+C033,2025-05-26,34,Male,Desk Lamp,Home,1,899,899
+C134,2024-09-10,50,Female,Water Bottle,Home,2,250,500
+C064,2024-02-24,23,Female,Pen Set,Stationery,1,120,120
+C052,2024-02-12,59,Female,Notebook,Stationery,3,80,240
+C054,2024-07-16,43,Female,Water Bottle,Home,1,250,250
+C005,2025-05-23,27,Male,Backpack,Accessories,2,1299,2598
+C017,2025-05-23,54,Female,Lunch Box,Home,1,399,399
+C145,2024-09-08,23,Male,Backpack,Accessories,2,1299,2598
+C079,2025-02-16,51,Other,Notebook,Stationery,4,80,320
+C071,2024-08-30,37,Female,Wireless Mouse,Electronics,1,599,599
+C121,2025-06-02,61,Female,Notebook,Stationery,3,80,240
+C044,2025-03-14,41,Male,Wallet,Accessories,2,699,1398
+C060,2025-06-15,56,Male,Wallet,Accessories,2,699,1398
+C148,2024-09-14,33,Female,Notebook,Stationery,3,80,240
+C089,2024-02-26,19,Female,Diary,Stationery,4,180,720
+C057,2024-12-30,38,Male,Pen Set,Stationery,2,120,240
+C059,2025-05-21,53,Female,Diary,Stationery,4,180,720
+C044,2024-05-28,45,Female,Desk Lamp,Home,4,899,3596
+C049,2024-12-26,35,Female,Pen Set,Stationery,3,120,360
+C076,2024-02-08,22,Female,Pen Set,Stationery,3,120,360
+C033,2025-01-30,59,Male,Wallet,Accessories,2,699,1398
+C146,2025-02-18,30,Male,Diary,Stationery,3,180,540
+C101,2025-05-22,23,Female,Water Bottle,Home,3,250,750
+C139,2024-12-25,36,Male,Wallet,Accessories,4,699,2796
+C006,2024-11-12,47,Male,Wallet,Accessories,1,699,699
+C023,2025-05-14,19,Male,USB Cable,Electronics,1,199,199
+C070,2025-04-11,27,Female,Water Bottle,Home,2,250,500
+C149,2024-11-06,33,Male,Diary,Stationery,4,180,720
+C041,2024-07-23,20,Female,Keyboard,Electronics,3,999,2997
+C037,2024-08-25,41,Male,Diary,Stationery,1,180,180
+C129,2025-06-12,56,Female,Wireless Mouse,Electronics,4,599,2396
+C018,2025-05-24,60,Female,Backpack,Accessories,4,1299,5196
+C073,2024-02-25,42,Male,Pen Set,Stationery,4,120,480
+C141,2024-12-15,47,Female,Wallet,Accessories,3,699,2097
+C018,2024-07-21,24,Male,Notebook,Stationery,2,80,160
+C110,2024-05-01,31,Female,Keyboard,Electronics,1,999,999
+C079,2025-04-23,63,Female,Wireless Mouse,Electronics,1,599,599
+C018,2024-08-25,25,Male,Lunch Box,Home,3,399,1197
+C007,2024-07-25,24,Female,Diary,Stationery,3,180,540
+C087,2025-06-09,28,Female,USB Cable,Electronics,4,199,796
+C015,2024-04-13,26,Male,Desk Lamp,Home,2,899,1798
+C037,2024-04-18,56,Other,Pen Set,Stationery,1,120,120
+C131,2024-02-14,65,Male,USB Cable,Electronics,3,199,597
+C031,2024-07-15,38,Female,Desk Lamp,Home,1,899,899
+C144,2024-10-19,40,Female,Pen Set,Stationery,4,120,480
+C059,2024-04-21,32,Male,Lunch Box,Home,3,399,1197
+C126,2024-01-25,54,Female,Headphones,Electronics,4,1499,5996
+C109,2024-06-03,58,Female,Wireless Mouse,Electronics,1,599,599
+C086,2024-10-19,59,Female,Wireless Mouse,Electronics,4,599,2396
+C044,2025-03-09,21,Other,Desk Lamp,Home,4,899,3596
+C043,2024-06-18,42,Other,Diary,Stationery,1,180,180
+C082,2024-04-19,59,Male,Notebook,Stationery,3,80,240
+C127,2025-03-30,47,Male,Notebook,Stationery,4,80,320
+C059,2024-12-08,56,Male,Notebook,Stationery,4,80,320
+C146,2024-10-24,28,Male,Wallet,Accessories,4,699,2796
+C042,2025-02-22,39,Female,Desk Lamp,Home,2,899,1798
+C014,2024-07-16,23,Female,Water Bottle,Home,2,250,500
+C126,2024-11-06,39,Male,Diary,Stationery,3,180,540
+C024,2024-11-30,33,Female,Notebook,Stationery,1,80,80
+C100,2024-06-03,28,Male,Wallet,Accessories,4,699,2796
+C036,2025-05-27,19,Female,Keyboard,Electronics,4,999,3996
+C023,2024-07-13,21,Female,Notebook,Stationery,4,80,320
+C081,2024-11-07,30,Male,Pen Set,Stationery,4,120,480
+C098,2025-03-11,56,Male,Water Bottle,Home,3,250,750
+C053,2025-04-17,24,Female,Backpack,Accessories,4,1299,5196
+C128,2024-09-15,39,Male,Water Bottle,Home,2,250,500
+C082,2024-07-25,23,Female,Headphones,Electronics,4,1499,5996
+C025,2024-12-03,49,Male,Headphones,Electronics,1,1499,1499
+C109,2024-08-25,54,Female,Diary,Stationery,1,180,180
